@@ -26,9 +26,10 @@ If everything matches, you should be good to go.
 **Short answer:** no.
 
 **Long answer:** no, but OpenVoiceSharp does not provide:
-- Anything to modify audio (effets, panning, soft clipping, etc)
+- Anything to modify audio (effects, panning, soft clipping, etc)
 - A way to send binary packets over network 
 - A super complex activity detection algorithm or noise suppression
+- Features such as groups, teams or muting
 
 Everything I said previously is up to you to figure out, which shouldn't be too hard depending on the engine or app you use/make. OpenVoiceSharp is meant to be as basic as possible.
 
