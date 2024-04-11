@@ -1,1 +1,41 @@
-_ _
+# Introduction..
+
+_**OpenVoiceSharp** basically will help you getting the annoying part of encoding and making all the basic voice chat stuff, while you can focus on making your game or app. BUT all things considered:_
+
+**I will not annoy you with the boring details. All you gotta know is a few things:**
+
+- [PCM](https://en.wikipedia.org/wiki/Pulse-code_modulation) - Think of this as raw audio; it is not encoded in anything special and is used by your computer at a lower level. This is the data your microphone returns or other stuff.
+- [Opus](https://en.wikipedia.org/wiki/Opus_(audio_format)) - This is a lossy audio format; it's an encoding applied to PCM that basically makes your packets smaller using algorithms. It is pretty much used everywhere when it comes to VoIP, *even Discord*.
+- [Resampling](https://en.wikipedia.org/wiki/Resampling_(statistics)) - This is a technique that you might need to use if the engine/app or anything you use does not return the correct format to read the incoming audio from OpenVoiceSharp or write to your `VoiceChatInterface`.
+- [RNNoise](https://en.wikipedia.org/wiki/Noise_reduction) - This is the noise suppression algorithm; embedded in OpenVoiceSharp, and toggleable. It runs over the CPU, so it is up to you to know if you want it or not. *It is enabled by default.*
+- [WebRTC VAD](https://en.wikipedia.org/wiki/Voice_activity_detection) - This the voice activity detector; embedded in OpenVoiceSharp using WebRTC's VAD. It detects if someone is talking or not depending on the `OperatingMode` you've specified.
+
+# Format 
+
+**OpenVoiceSharp** uses the RNNoise/Opus/WebRTC format, meaning your input must be:
+- A 16 bit PCM byte[] array (if needed, the `VoiceUtilities` can help you in 
+- At 48000Hz
+- Stereo or Mono (if needed, the `VoiceChatInterface` can force it to be Mono or Stereo according to your needs.)
+- A frame length of 20 ms
+
+If you do not feel like handling all of that, the `BasicMicrophoneRecorder` handles pretty much everything for you (using NAudio).
+If everything matches, you should be good to go.
+
+# Do I need a certain library or engine to use OpenVoiceSharp?
+
+**Short answer:** no.
+
+**Long answer:** no, but OpenVoiceSharp does not provide:
+- Anything to modify audio (effets, panning, soft clipping, etc)
+- A way to send binary packets over network 
+- A super complex activity detection algorithm or noise suppression
+
+Everything I said previously is up to you to figure out, which shouldn't be too hard depending on the engine or app you use/make. OpenVoiceSharp is meant to be as basic as possible.
+
+# How do I install OpenVoiceSharp?
+
+Soon:tm:
+
+# How do I use OpenVoiceSharp?
+
+Soon:tm:
