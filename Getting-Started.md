@@ -18,8 +18,10 @@ _**OpenVoiceSharp** will basically help you getting the annoying part of encodin
 - Stereo or Mono (if needed, the `VoiceChatInterface` can force it to be Mono or Stereo according to your needs.)
 - A frame length of 20 ms
 
-If you do not feel like handling all of that, the `BasicMicrophoneRecorder` handles pretty much everything for you (using NAudio).
-If everything matches, you should be good to go.
+For recording, if you do not feel like handling all of that, the `BasicMicrophoneRecorder` handles pretty much everything for you (using NAudio).
+For playing back, a `BufferedWaveProvider` class from NAudio exists, but if you use a game engine, it should have a native way of supporting raw PCM samples in real time. 
+
+**If everything matches, you should be good to go. 👍**
 
 # Do I need a certain library or engine to use OpenVoiceSharp?
 
@@ -30,6 +32,7 @@ If everything matches, you should be good to go.
 - A way to send binary packets over network 
 - A super complex activity detection algorithm or noise suppression
 - Features such as groups, teams or muting
+- A native way to playback the audio samples (that's up to the engine/app you use)
 
 Everything I said previously is up to you to figure out, which shouldn't be too hard depending on the engine or app you use/make. OpenVoiceSharp is meant to be as basic as possible.
 
