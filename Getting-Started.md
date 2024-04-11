@@ -13,7 +13,7 @@ _**OpenVoiceSharp** will basically help you getting the annoying part of encodin
 # Format 
 
 **OpenVoiceSharp** uses the RNNoise/Opus/WebRTC format, meaning your input must be:
-- A 16 bit PCM byte[] array (if needed, the `VoiceUtilities` can help you in 
+- A 16 bit PCM byte[] array (if needed, the `VoiceUtilities` can help you in converting to or from float32)
 - At 48000Hz
 - Stereo or Mono (if needed, the `VoiceChatInterface` can force it to be Mono or Stereo according to your needs.)
 - A frame length of 20 ms
