@@ -33,9 +33,7 @@ For playback, a `BufferedWaveProvider` class from NAudio exists, but if you use 
 
 # Do I need a certain library or engine to use OpenVoiceSharp?
 
-**Short answer:** no.
-
-**Long answer:** no, but OpenVoiceSharp does not provide:
+No, but OpenVoiceSharp does not provide:
 - Anything to modify audio (effects, panning, soft clipping, etc)
 - A way to send binary packets over network 
 - A super complex activity detection algorithm or noise suppression
@@ -79,15 +77,15 @@ Otherwise, here's the very short answer:
 
 ## If you know what you're doing
 ### To send/encode
-- Step 1: Record 20 ms of the microphone at 48000Hz (mono or stereo) 
+1. Record 20 ms of the microphone at 48000Hz (mono or stereo) 
 > Note that this is taken care of easily using `BasicMicrophoneRecorder`.
-- Step 2: Encode to 16 bit PCM data, make sure to convert using `VoiceUtilities` if needed if your input is float32
-- Step 3: Send your encoded data and its length in the network (that is obviously up to you to figure out)
+2. Encode to 16 bit PCM data, make sure to convert using `VoiceUtilities` if needed if your input is float32
+3. Send your encoded data and its length in the network (that is obviously up to you to figure out)
 
 ### To receive/decode/playback
-- Step 1: Decode the opus data, this will give you a 16 bit PCM byte[] array.
-- Step 2: Make sure the format matches with your target engine/app. Most game engines take float32, but some take 16 bit PCM natively, so you'll have to look yourself and figure out, but again, make sure to convert using `VoiceUtilities` if needed if your output needs float32.
-- Step 3: Play it back... depending on your engine/app.
+1. Decode the opus data, this will give you a 16 bit PCM byte[] array.
+2. Make sure the format matches with your target engine/app. Most game engines take float32, but some take 16 bit PCM natively, so you'll have to look yourself and figure out, but again, make sure to convert using `VoiceUtilities` if needed if your output needs float32.
+3. Play it back... depending on your engine/app.
 
 
 ## If you don't know what you're doing
