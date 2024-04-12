@@ -105,3 +105,7 @@ But here's how you find how to do it yourself, it comes down to 4 steps:
 
 >[!TIP]
 > You should be able to find this via the documentation yourself, it should be said somewhere, so look for the right tags, but I've done most of that work for you in the usage examples.
+
+# Need help?
+
+Try contacting me, [opening an issue](https://github.com/realcoloride/OpenVoiceSharp/issues/new) or join the [OpenVoiceSharp Discord server](https://discord.gg/9J3xANY9K5) for help. Good luck!
