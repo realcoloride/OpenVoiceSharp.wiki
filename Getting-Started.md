@@ -47,13 +47,15 @@ Everything I said previously is up to you to figure out, which shouldn't be too 
 
 Right click on the solution you wish to install OpenVoiceSharp on and select "Manage NuGet Packages...".
 
-![image](https://github.com/realcoloride/OpenVoiceSharp/assets/108619637/fc83be86-e51a-4e04-938c-9c09ebc089fb)
+![Right Click on Solution](https://github.com/realcoloride/OpenVoiceSharp/assets/108619637/fc83be86-e51a-4e04-938c-9c09ebc089fb)
 
-When the NuGet package manager page shows up, search for **OpenVoiceSharp** and click install.
+When the NuGet Package Manager page shows up, search for **OpenVoiceSharp** and click install.
 
-![image](https://github.com/realcoloride/OpenVoiceSharp/assets/108619637/94da4cd2-110a-4a0e-8d0c-557831989e79)
+![NuGet Package Manager](https://github.com/realcoloride/OpenVoiceSharp/assets/108619637/94da4cd2-110a-4a0e-8d0c-557831989e79)
 
-Accept the licenses (more info [there](https://github.com/realcoloride/OpenVoiceSharp/blob/master/README.md#licenses--disclaimer)).
+Apply and accept the licenses (more info [there](https://github.com/realcoloride/OpenVoiceSharp/blob/master/README.md#licenses--disclaimer)).
+
+![Apply](https://github.com/realcoloride/OpenVoiceSharp/assets/108619637/a95fb806-7d56-4214-8896-1d04e8b40d4d)
 
 ## Via the dotnet CLI
 
@@ -64,7 +66,7 @@ dotnet add package openvoicesharp
 ```
 
 > [!TIP]
-> By default, on net6.0 projects, the dll files should be linked and automatically be in the project's output folder. If not, drag the necessary files in your project's output folder. Depending on the engine you use, I provide instructions in the guides.
+> By default, on .NET projects, the DLL files should be linked and automatically be in the project's output folder. If not, drag the necessary files in your project's output folder. Depending on the engine you use, I provide instructions in the guides.
 
 # How do I use OpenVoiceSharp?
 
