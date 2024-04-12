@@ -48,7 +48,9 @@ To begin, make sure to create a C# file containing a node or singleton able to m
 
 Here you have two choices. Either using the capture and recorder classes and deal with the annoying stuff (just remember to make sure to convert in the [right format later](https://github.com/realcoloride/OpenVoiceSharpGodot)), or use the `BasicMicrophoneRecorder` class that does the job for ya.
 
-For simplicity's sake, I've preferred to use `BasicMicrophoneRecorder`, but using the built in Godot stuff is a viable option. I recommend you check out how [another package does it (OLD but works)](https://github.com/ikbencasdoei/godot-voip/blob/master/addons/godot-voip/gdnative/src/voice_instance/mic.rs); it should not be that hard to use. **Again, remember to use [the right format](https://github.com/ikbencasdoei/godot-voip/blob/master/addons/godot-voip/gdnative/src/voice_instance/mic.rs) and to convert to float32, and to store a float[] array that will contain your buffer for memory efficiency.**
+For simplicity's sake, I've preferred to use `BasicMicrophoneRecorder`, but using the built in Godot stuff is a viable option. I recommend you check out how [another package does it (OLD but works)](https://github.com/ikbencasdoei/godot-voip/blob/master/addons/godot-voip/gdnative/src/voice_instance/mic.rs); it should not be that hard to use. 
+
+**Again, remember to use [the right format](https://github.com/ikbencasdoei/godot-voip/blob/master/addons/godot-voip/gdnative/src/voice_instance/mic.rs) and to convert to 16 bit PCM to encode, and to store a float[] or byte[] array that will contain your buffer for memory efficiency depending on what you're doing.**
 
 The following samples are going to come from [`VoiceChatManager.cs`](https://github.com/realcoloride/OpenVoiceSharpGodot/blob/main/VoiceChatManager.cs).
 
@@ -137,7 +139,7 @@ Here I (along with in other places), when someone connects or for when you conne
 
 #### Decode the data and playback
 
-For this example, since I record in stereo as Godot takes in float 32 PCM only, here is a basic loopback example that converts the 16 bit PCM data into float32 then gets pushed into Vector2 in the stream's playback.
+For this example, since I record in stereo as Godot takes in float32 PCM only, here is a basic loopback example that converts the 16 bit PCM data into float32 then gets pushed into Vector2 in the stream's playback.
 
 ```cs
 
