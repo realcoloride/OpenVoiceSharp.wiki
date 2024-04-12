@@ -187,6 +187,8 @@ For this example, since I record in stereo as Godot takes in float32 PCM only, h
 
 Here it is pretty straightforward, I make a new Bus that adds the reverb effect (this of course can be premade in the editor or made with code like in here) along with toggling it when the box is toggled.
 
+The sample logic can be applied for any kind of effects you wish to make, for instance, if you make proximity chat and your players are in an echoey room, you can implement the Reverb effect shown here, ***or for example, if you make something like a walkie-talkie for a horror game, you could pretty much do the same, however I did not try to figure out the effects to use and their settings to reach such effect.***
+
 ## Demo & Conclusion 
 
 https://github.com/realcoloride/OpenVoiceSharpGodot/assets/108619637/6d7da954-fd32-4d26-85e2-d5fff8e9e540
