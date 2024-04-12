@@ -8,6 +8,4 @@ Agnostic VoIP Voice Chat and Audio Streaming C# library.
 
 [Whats OpenVoiceSharp?](https://github.com/realcoloride/OpenVoiceSharp/blob/master/README.md)
 
-[How do I use OpenVoiceSharp?](https://github.com/realcoloride/OpenVoiceSharp/)
-
-[How do I use OpenVoiceSharp on x or y engine?](https://github.com/realcoloride/OpenVoiceSharp/)
+[How do I use OpenVoiceSharp?](https://github.com/realcoloride/OpenVoiceSharp/wiki/Usage)
