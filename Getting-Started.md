@@ -14,6 +14,9 @@ _**OpenVoiceSharp** will basically help you getting the annoying part of encodin
 
 ***You do not have to fully understand how 16 bit PCM and float32 work but you need to know that they do basically the same thing, but some engines/apps prefer a format over another for precision or other reasons.***
 
+> [!WARNING]
+> **This package is not very beginner developer friendly.** The package is **not** your typical asset store plugin or extension that does all the job for you in one click. Even though I have tried to cover examples for the broadest of cases, it assumes you know a bit about manipulating about stuff like float and binary arrays, optimization, multiplayer/networking or threading and a tiny bit of procedural audio knowledge and knowing how to use your game engine or app. But again, do not hesitate to ask for help (see below) if you need. Make sure to check the examples if you are confused. 
+
 # Format 
 
 **OpenVoiceSharp** uses the RNNoise/Opus/WebRTC VAD format, meaning your input must be:
