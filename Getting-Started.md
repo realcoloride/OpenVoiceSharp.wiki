@@ -1,6 +1,6 @@
 # Introduction
 
-![very stupid oversimpilification of how voice chat works](https://github.com/realcoloride/OpenVoiceSharp/assets/108619637/577888f2-cdb1-4bc2-9e58-c239a5648940)
+<a href="https://github.com/realcoloride/OpenVoiceSharp/assets/108619637/577888f2-cdb1-4bc2-9e58-c239a5648940">![very stupid oversimpilification of how voice chat works](https://github.com/realcoloride/OpenVoiceSharp/assets/108619637/577888f2-cdb1-4bc2-9e58-c239a5648940)</a>
 
 _**OpenVoiceSharp** will basically help you getting the annoying part of encoding and making all the basic voice chat stuff, while you can focus on making your game or app. BUT all things considered:_
 
