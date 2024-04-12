@@ -62,7 +62,7 @@ Otherwise, here's the very short answer:
 - Step 1: Record 20 ms of the microphone at 48000Hz (mono or stereo) 
 > Note that this is taken care of easily using `BasicMicrophoneRecorder`.
 - Step 2: Encode to 16 bit PCM data, make sure to convert using `VoiceUtilities` if needed if your input is float32
-- Step 3: Send your encoded data and its length (that is obviously up to you to figure out)
+- Step 3: Send your encoded data and its length in the network (that is obviously up to you to figure out)
 
 ### To receive/decode/playback
 - Step 1: Decode the opus data, this will give you a 16 bit PCM byte[] array.
