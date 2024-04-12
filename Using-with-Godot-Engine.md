@@ -77,9 +77,8 @@ MicrophoneRecorder.StartRecording();
 ### Playing back
 
 > [!TIP]
-> I highly advise you use another thread than the main thread for this for performance. But as this is meant to be a barebones boilerplate for you to implement, I have not considered crucial performance in mind.
-
-_The following example should be fast and efficient enough for most CPUs BUT the memory efficiency could be better as the float samples buffer per player/peer could be pre-allocated and stored somewhere else._
+> I highly advise you use another thread than the main thread to do this for performance. But because this is meant to be a barebones boilerplate for you to implement, thus I have not considered crucial performance in mind, but the following example should be fast and efficient enough for most CPUs. 
+> Though, the memory efficiency could be better as the float samples buffer per player/peer could be pre-allocated and stored somewhere else like in a dictionary.
 
 The workflow should look a little bit like this:
 ```
