@@ -9,6 +9,10 @@ _**OpenVoiceSharp** will basically help you getting the annoying part of encodin
 - [Resampling](https://en.wikipedia.org/wiki/Resampling_(statistics)) - This is a technique that you might need to use if the engine/app or anything you use does not return the correct format to read the incoming audio from OpenVoiceSharp or write to your `VoiceChatInterface`.
 - [RNNoise](https://en.wikipedia.org/wiki/Noise_reduction) - This is the noise suppression algorithm; embedded in OpenVoiceSharp, and toggleable. It runs over the CPU, so it is up to you to know if you want it or not. *It is enabled by default.*
 - [WebRTC VAD](https://en.wikipedia.org/wiki/Voice_activity_detection) - This the voice activity detector; embedded in OpenVoiceSharp using WebRTC's VAD. It detects if someone is talking or not depending on the `OperatingMode` you've specified.
+- [Stereo](https://en.wikipedia.org/wiki/Stereophonic_sound) or [Mono](https://en.wikipedia.org/wiki/Monaural) - This represents if your audio uses only one channel (Both) or two channels (Left and Right), this can vary the size of the buffer you can get (stereo is double the size since there are two channels).
+- [16 bit PCM format & float32 PCM format](https://en.wikipedia.org/wiki/Audio_bit_depth) - This is how the raw PCM data is encoded. You will hear this mentioned a lot, but to begin without going in detail; both of them store waves. One has much more nuance (float32) and can contain more data precision (since its made out of floats) and the other (16 bit) has less data precision (since its made out of bytes). **This is also why when converting from 16 bit PCM or float32 you need to make arrays double or half the size.**
+
+***You do not have to fully understand how 16 bit PCM and float32 work but you need to know that they do basically the same thing, but some engines/apps prefer a format over another for precision or other reasons.***
 
 # Format 
 
