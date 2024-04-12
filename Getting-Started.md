@@ -2,8 +2,6 @@
 
 _**OpenVoiceSharp** will basically help you getting the annoying part of encoding and making all the basic voice chat stuff, while you can focus on making your game or app. BUT all things considered:_
 
-> **Brace yourself, because there's quite some to read, but I promise to you this is important to know for later, so read this page fully.**
-
 **I will not annoy you with the boring details. All you gotta know is a few things:**
 
 - [PCM](https://en.wikipedia.org/wiki/Pulse-code_modulation) - Think of this as raw audio; it is not encoded in anything special and is used by your computer at a lower level. This is the data your microphone returns or other stuff.
