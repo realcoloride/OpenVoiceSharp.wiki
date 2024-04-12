@@ -45,7 +45,15 @@ Everything I said previously is up to you to figure out, which shouldn't be too 
 
 ## Via Visual Studio
 
-soon
+Right click on the solution you wish to install OpenVoiceSharp on and select "Manage NuGet Packages...".
+
+![image](https://github.com/realcoloride/OpenVoiceSharp/assets/108619637/fc83be86-e51a-4e04-938c-9c09ebc089fb)
+
+When the NuGet package manager page shows up, search for **OpenVoiceSharp** and click install.
+
+![image](https://github.com/realcoloride/OpenVoiceSharp/assets/108619637/94da4cd2-110a-4a0e-8d0c-557831989e79)
+
+Accept the licenses (more info [there](https://github.com/realcoloride/OpenVoiceSharp/blob/master/README.md#licenses--disclaimer)).
 
 ## Via the dotnet CLI
 
@@ -54,6 +62,9 @@ Open up a terminal in your project's folder and type the following:
 ```bash
 dotnet add package openvoicesharp
 ```
+
+> [!TIP]
+> By default, on net6.0 projects, the dll files should be linked and automatically be in the project's output folder. If not, drag the necessary files in your project's output folder. Depending on the engine you use, I provide instructions in the guides.
 
 # How do I use OpenVoiceSharp?
 
