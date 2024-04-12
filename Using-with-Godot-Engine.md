@@ -173,6 +173,7 @@ For this example, since I record in stereo as Godot takes in float 32 PCM only, 
 		AudioServer.AddBus(reverbBusIdx);
 		AudioServer.AddBusEffect(reverbBusIdx, new AudioEffectReverb(), 0);
 		AudioServer.SetBusName(reverbBusIdx, "VC");
+		AudioServer.SetBusEffectEnabled(reverbBusIdx, 0, false);
 
 		ReverbBox.Toggled += (toggled) => {
 			AudioServer.SetBusEffectEnabled(reverbBusIdx, 0, toggled);
