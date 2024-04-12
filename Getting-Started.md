@@ -77,7 +77,7 @@ I've made a basic implementation for most game engines out there along with an a
 
 #### What?
 
-The premise of voice chat is to send small bits of voice data over the network, however, that has a problem itself: it is uncompressed, which means that it can be pretty fat on the network and impact performance. This is why we use **Opus**, to basically "compress" the packets and then send them. 
+The premise of voice chat is to send small bits of voice data over the network, however, that has a problem itself: it is uncompressed, which means that it can be pretty fat on the network and impact performance. This is why we use **Opus**, to basically "compress/decompress" the packets then send or receive them. _Think of it like a very fast real time 7zip or WinRAR, but for voice data._
 
 OpenVoiceSharp doesn't just compress your packets, it also goes through Noise Suppression, for that, what's gonna happen is:
 - We convert to float32
