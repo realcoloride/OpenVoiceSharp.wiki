@@ -184,6 +184,8 @@ For this example, since I record in stereo as Godot takes in float32 PCM only, h
 
 Here it is pretty straightforward, I make a new Bus that adds the reverb effect (this of course can be premade in the editor or made with code like in here) along with toggling it when the box is toggled.
 
-## Conclusion
+## Demo & Conclusion 
+
+https://github.com/realcoloride/OpenVoiceSharpGodot/assets/108619637/6d7da954-fd32-4d26-85e2-d5fff8e9e540
 
 There you go! You should now be able to have fully integrated **OpenVoiceSharp** in no time. Remember to check the **barebone and example project in case you're lost [here](https://github.com/realcoloride/OpenVoiceSharpGodot)**.
