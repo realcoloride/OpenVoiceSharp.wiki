@@ -112,10 +112,7 @@ OpenVoiceSharp doesn't _just compress your packets_, it also goes through **Nois
 
 But here's how you find how to do it yourself, it comes down to 4 steps:
 
-- Find what format your engine takes in:
-- - **Godot Engine** for example, takes in float32, but as a Vector2 array (for the left and right channel)
-- - **Unity** for example, takes in float32 as a float[] array
-- - **MonoGame** for example, takes in 16 bit PCM as a byte[] array
+- Find what format your game engine or app takes in [here](https://github.com/realcoloride/OpenVoiceSharp/wiki/Audio-Formats-per-Engine)
 - Find a way to play that back in real time or "feed" the incoming data
 - **And thats it.**
 
