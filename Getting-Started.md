@@ -39,7 +39,7 @@ Everything I said previously is up to you to figure out, which shouldn't be too 
 
 # How do I install OpenVoiceSharp?
 
-## Via Visual Studio:
+## Via Visual Studio
 
 soon
 
