@@ -22,9 +22,9 @@ _**OpenVoiceSharp** will basically help you getting the annoying part of encodin
 - Stereo or Mono (if needed, the `VoiceChatInterface` can force it to be Mono or Stereo according to your needs.)
 - A frame length of 20 ms
 
-For recording, if you do not feel like handling all of that, the `BasicMicrophoneRecorder` handles pretty much everything for you (using NAudio).
+For recording, if you do not feel like handling recording, the `BasicMicrophoneRecorder` handles pretty much everything for you (using NAudio).
 
-For playing back, a `BufferedWaveProvider` class from NAudio exists, but if you use a game engine, it should have a native way of supporting raw PCM samples in real time. 
+For playback, a `BufferedWaveProvider` class from NAudio exists, but if you use a game engine, it should have a native way of supporting raw PCM samples in real time. 
 
 **If everything matches, you should be good to go. 👍**
 
