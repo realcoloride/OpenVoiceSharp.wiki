@@ -95,10 +95,12 @@ I've made a basic implementation for most game engines out there along with an a
 
 #### What?
 
-The premise of voice chat is to send small bits of voice data over the network, however, that has a problem itself: it is uncompressed, which means that it can be pretty fat on the network and impact performance. This is why we use **Opus**, to basically "compress/decompress" the packets then send or receive them. _Think of it like a very fast real time 7zip or WinRAR, but for voice data._
+The premise of voice chat is **to send small bits of voice data over the network**, however, _that has a problem itself: it is uncompressed, which means that it can be pretty fat on the network and impact performance_. 
 
-OpenVoiceSharp doesn't just compress your packets, it also goes through Noise Suppression, for that, what's gonna happen is:
-- We convert to float32
+This is why we use **Opus**, to basically "compress/decompress" the packets then send or receive them. _Think of it like a very fast real time 7zip or WinRAR, but for voice data._
+
+OpenVoiceSharp doesn't _just compress your packets_, it also goes through **Noise Suppression**. Here's how it goes:
+- We convert from 16 bit PCM to float32 PCM
 - Process it through RNNoise
 - Convert it back to 16 bit PCM
 
@@ -106,19 +108,19 @@ OpenVoiceSharp doesn't just compress your packets, it also goes through Noise Su
 
 #### Great, now we're sending voice data... How do we even play that back?
 
-This ultimately depends on the engine/app you use. Like I said earlier, I've tried to make examples for the most popular ones. 
+**This ultimately depends on the engine/app you use.** _Like I said earlier, I've tried to make examples for the most popular ones._
 
 But here's how you find how to do it yourself, it comes down to 4 steps:
 
 - Find what format your engine takes in:
-- - Godot Engine for example, takes in float32, but as a Vector2 array (for the left and right channel)
-- - Unity for example, takes in float32 as a float[] array
-- - MonoGame for example, takes in 16 bit PCM as a byte[] array
+- - **Godot Engine** for example, takes in float32, but as a Vector2 array (for the left and right channel)
+- - **Unity** for example, takes in float32 as a float[] array
+- - **MonoGame** for example, takes in 16 bit PCM as a byte[] array
 - Find a way to play that back in real time or "feed" the incoming data
 - **And thats it.**
 
 >[!TIP]
-> You should be able to find this via the documentation yourself, it should be said somewhere, so look for the right tags, but I've done most of that work for you in the usage examples.
+> 11/10 times you should be able to find the format via the documentation yourself. So look for the right tags, BUT I've done most of that work for you in the usage examples.
 
 # Need help?
 
