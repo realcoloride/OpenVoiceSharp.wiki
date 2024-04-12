@@ -77,9 +77,15 @@ MicrophoneRecorder.StartRecording();
 ### Playing back
 
 > [!TIP]
-> I highly advise you use another thread than the main thread for this, as this is meant to be a barebones boilerplate for you to implement.
+> I highly advise you use another thread than the main thread for this for performance. But as this is meant to be a barebones boilerplate for you to implement, I have not considered crucial performance in mind.
 
-_The following example should be fast and efficient enough but the memory efficient could be better as the float samples buffer could be pre-allocated and stored somewhere else. I've decided to keep this example simple and not do it._
+_The following example should be fast and efficient enough for most CPUs BUT the memory efficiency could be better as the float samples buffer per player/peer could be pre-allocated and stored somewhere else._
+
+The workflow should look a little bit like this:
+```
+VoiceChatManager node
+|_ AudioStreamPlayer for each peer with as stream the continuous playback
+```
 
 **Lets cover this via bullet points:**
 
@@ -110,13 +116,11 @@ I also assign it to the Bus VC, that I will get into later, that will allow us t
 
 ```
 
-Here I (along with in other places), when someone connects or for when you connect, to create both new and old players streams to receive audio.
+Here I (along with in other places), when someone connects or for when you connect, to create both new and old players (including yourself) streams to receive audio.
 ```cs
 
 		Multiplayer.PeerConnected += (id) => {
 			CreateStreamPlayer(id);
-			// create even one for yourself
-			CreateStreamPlayer(Peer.GetUniqueId());
 		};
 
 		Multiplayer.PeerDisconnected += (id) => {
