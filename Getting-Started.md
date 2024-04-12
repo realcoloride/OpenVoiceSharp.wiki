@@ -39,7 +39,17 @@ Everything I said previously is up to you to figure out, which shouldn't be too 
 
 # How do I install OpenVoiceSharp?
 
-Soon:tm:
+## Via Visual Studio:
+
+soon
+
+## Via the dotnet CLI
+
+Open up a terminal in your project's folder and type the following:
+
+```bash
+dotnet add package openvoicesharp
+```
 
 # How do I use OpenVoiceSharp?
 
