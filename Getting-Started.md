@@ -1,4 +1,4 @@
-# Introduction..
+# Introduction
 
 _**OpenVoiceSharp** will basically help you getting the annoying part of encoding and making all the basic voice chat stuff, while you can focus on making your game or app. BUT all things considered:_
 
