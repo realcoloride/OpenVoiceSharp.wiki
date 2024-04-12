@@ -53,4 +53,51 @@ dotnet add package openvoicesharp
 
 # How do I use OpenVoiceSharp?
 
-Soon:tm:
+> For a very basic example of recording, encoding and decoding, check out [`Example.cs`](https://github.com/realcoloride/OpenVoiceSharp/blob/master/Example.cs).
+
+Otherwise, here's the very short answer:
+
+## If you know what you're doing
+### To send/encode
+- Step 1: Record 20 ms of the microphone at 48000Hz (mono or stereo) 
+> Note that this is taken care of easily using `BasicMicrophoneRecorder`.
+- Step 2: Encode to 16 bit PCM data, make sure to convert using `VoiceUtilities` if needed if your input is float32
+- Step 3: Send your encoded data and its length (that is obviously up to you to figure out)
+
+### To receive/decode/playback
+- Step 1: Decode the opus data, this will give you a 16 bit PCM byte[] array.
+- Step 2: Make sure the format matches with your target engine/app. Most game engines take float32, but some take 16 bit PCM natively, so you'll have to look yourself and figure out, but again, make sure to convert using `VoiceUtilities` if needed if your output needs float32.
+- Step 3: Play it back... depending on your engine/app.
+
+
+## If you don't know what you're doing
+I've made a basic implementation for most game engines out there along with an agnostic console example. Check them out in the sidebar.
+
+**However, I recommend you actually understand what I am telling you to do up there.**
+
+#### What?
+
+The premise of voice chat is to send small bits of voice data over the network, however, that has a problem itself: it is uncompressed, which means that it can be pretty fat on the network and impact performance. This is why we use **Opus**, to basically "compress" the packets and then send them. 
+
+OpenVoiceSharp doesn't just compress your packets, it also goes through Noise Suppression, for that, what's gonna happen is:
+- We convert to float32
+- Process it through RNNoise
+- Convert it back to 16 bit PCM
+
+*Then eventually, we actually encode the packet through Opus.*
+
+#### Great, now we're sending voice data... How do we even play that back?
+
+This ultimately depends on the engine/app you use. Like I said earlier, I've tried to make examples for the most popular ones. 
+
+But here's how you find how to do it yourself, it comes down to 4 steps:
+
+- Find what format your engine takes in:
+- - Godot Engine for example, takes in float32, but as a Vector2 array (for the left and right channel)
+- - Unity for example, takes in float32 as a float[] array
+- - MonoGame for example, takes in 16 bit PCM as a byte[] array
+- Find a way to play that back in real time or "feed" it the incoming data
+- And thats it.
+
+>[!TIP]
+> You should be able to find this via the documentation yourself, it should be said somewhere, so look for the right tags, but I've done most of that work for you in the usage examples.
