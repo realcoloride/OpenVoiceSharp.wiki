@@ -1,4 +1,4 @@
-|Game Engine|Recording format (native*)|Native* sample rate|Playback format|Source|Wiki link|
+|Game Engine|Native* recording format|Native* recording sample rate|Playback format|Source|Wiki link|
 |-|-|-|-|-|-|
 |**Godot Engine**|Stereo float32 PCM as Vector2 (for the left and right channel)|Depends on the project's driver settings, which can impact the audio quality|Stereo float32 PCM as Vector2 (for the left and right channel)|[`AudioEffectCapture` class](https://docs.godotengine.org/en/latest/classes/class_audioeffectcapture.html#description)|[Using with Godot Engine](https://github.com/realcoloride/OpenVoiceSharp/wiki/Using-with-Godot-Engine)|
 |**Unity**|?|?|?|?|[Using with Unity](https://github.com/realcoloride/OpenVoiceSharp/wiki/Using-with-Unity)
