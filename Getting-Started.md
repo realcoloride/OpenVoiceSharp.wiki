@@ -96,8 +96,8 @@ But here's how you find how to do it yourself, it comes down to 4 steps:
 - - Godot Engine for example, takes in float32, but as a Vector2 array (for the left and right channel)
 - - Unity for example, takes in float32 as a float[] array
 - - MonoGame for example, takes in 16 bit PCM as a byte[] array
-- Find a way to play that back in real time or "feed" it the incoming data
-- And thats it.
+- Find a way to play that back in real time or "feed" the incoming data
+- **And thats it.**
 
 >[!TIP]
 > You should be able to find this via the documentation yourself, it should be said somewhere, so look for the right tags, but I've done most of that work for you in the usage examples.
