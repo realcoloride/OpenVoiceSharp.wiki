@@ -255,9 +255,7 @@ ReverbBox.Toggled += (toggled) => {
 Here it is pretty straightforward, I make a new Bus that adds the reverb effect and I enable/disable it whenever the reverb box is toggled.
 
 >[!TIP]
-> The sample logic can be applied for any kind of effects you wish to make, for instance, if you make proximity chat and your players are in an echoey room, you can implement the Reverb effect shown here, ***or for example, if you make something like a walkie-talkie for a horror game, you could pretty much do the same, however I did not try to figure out the effects to use and their settings to reach such effect.***
-
-If you wish to see more information about audio effects (with any engine), [click here](https://github.com/realcoloride/OpenVoiceSharp/wiki/Voice-Effects).
+> The sample logic can be applied for any kind of effects you wish to make, for instance, if you make proximity chat and your players are in an echoey room, you can implement the Reverb effect shown here. If you wish to see more information about audio effects (with any engine), [click here](https://github.com/realcoloride/OpenVoiceSharp/wiki/Voice-Effects).
 
 ## Demo & Conclusion 
 
