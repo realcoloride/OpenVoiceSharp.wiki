@@ -112,11 +112,12 @@ OpenVoiceSharp doesn't _just compress your packets_, it also goes through **Nois
 
 **This ultimately depends on the engine/app you use.** _Like I said earlier, I've tried to make examples for the most popular ones._
 
-But here's how you find how to do it yourself, it comes down to 4 steps:
+But here's how you find how to do it yourself, it comes down to 2 steps:
 
 - Find what format your game engine or app takes in [here](https://github.com/realcoloride/OpenVoiceSharp/wiki/Audio-Formats-per-Engine)
 - Find a way to play that back in real time or "feed" the incoming data
-- **And thats it.**
+
+**And thats it.**
 
 >[!TIP]
 > 11/10 times you should be able to find the format via the documentation yourself. So look for the right tags, BUT I've done most of that work for you [here](https://github.com/realcoloride/OpenVoiceSharp/wiki/Audio-Formats-per-Engine).
