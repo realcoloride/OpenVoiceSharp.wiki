@@ -4,7 +4,7 @@ _You've finally set up OpenVoiceSharp for your project, and now you want to add 
 
 Depending on the game engine or app you use, you can apply audio effects to the voice data you're getting. _In most examples, I try to show how you can do a simple reverb effect._
 
-But come to realize, most effects you'll want to do require you at least a little bit of how audio editing knowledge. In this article, I'll try to show some basic examples on how you can implement some common effects to your game or app.
+But come to realize, most effects you'll want to do require you at least a little bit of audio manipulation knowledge. In this article, I'll try to show some basic examples on how you can implement some common effects to your game or app. ***And no, I wont bore you with the annoying audio theory stuff.***
 
 >[!TIP]
 > **Voice effects can be crucial for the immersion of your game! So go crazy and test stuff out, audio manipulation is fun!**
