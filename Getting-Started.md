@@ -119,7 +119,7 @@ But here's how you find how to do it yourself, it comes down to 4 steps:
 - **And thats it.**
 
 >[!TIP]
-> 11/10 times you should be able to find the format via the documentation yourself. So look for the right tags, BUT I've done most of that work for you in the usage examples.
+> 11/10 times you should be able to find the format via the documentation yourself. So look for the right tags, BUT I've done most of that work for you [here](https://github.com/realcoloride/OpenVoiceSharp/wiki/Audio-Formats-per-Engine).
 
 # Need help?
 
