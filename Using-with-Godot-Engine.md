@@ -26,7 +26,7 @@ The following files are (replace with Release if needed):
 |`WebRtcVadSharp.dll`|/.godot/mono/temp/bin/Debug/WebRtcVadSharp.dll|
 |`opus.dll`|/.godot/mono/temp/bin/Debug/runtimes/windows-x64/opus.dll|
 |`rnnoise.dll`|/.godot/mono/temp/bin/Debug/runtimes/windows-x64/rnnoise.dll|
-|`WebRtcVad.dll`|/Users/[user]/.nuget/packages/webrtcvadsharp/[version]/lib/netstandard2.0/WebRtcVad.dll|
+|`WebRtcVad.dll`|X:/Users/[user]/.nuget/packages/webrtcvadsharp/[version]/build/win-x64/WebRtcVad.dll|
 
 > [!WARNING]  
 > You need to also make sure those files are present where your game is built & ran. If you need, you can use a batch file to automate the process.
