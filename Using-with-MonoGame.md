@@ -54,6 +54,7 @@ Profile class containg Steam user
 |_ DynamicSoundEffectInstance per user
 |_ Texture2D for the avatar
 ```
+![image](https://github.com/realcoloride/OpenVoiceSharp/assets/108619637/c726fc35-3f1b-45e8-8b54-d64e1ce10826)
 
 The `Profile` class contains those basic properties but they can be customized by your own class or workflow. The [`Profile.cs`](https://github.com/realcoloride/OpenVoiceSharpMonoGame/blob/master/Profile.cs) sample contains also a basic asynchronous way of loading the steam avatar into a `Texture2D` instance.
 
