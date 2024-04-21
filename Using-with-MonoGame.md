@@ -48,7 +48,9 @@ soon
 
 ## Demo & conclusion
 
-[soon]
+https://github.com/realcoloride/OpenVoiceSharpMonoGame/assets/108619637/fe38fcce-7f6f-451f-be2b-5b784ed650e2
+
+Demo using a soundboard, but voice can be used aswell.
 
 There you go! You should now be able to have fully integrated **OpenVoiceSharp** in no time. Remember to check the **barebone and example project in case you're lost [here](https://github.com/realcoloride/OpenVoiceSharpMonoGame)**.
 
