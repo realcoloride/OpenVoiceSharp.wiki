@@ -254,7 +254,7 @@ ReverbBox.Toggled += (toggled) => {
 
 Here it is pretty straightforward, I make a new Bus that adds the reverb effect and I enable/disable it whenever the reverb box is toggled.
 
-**As of toggling Noise Suppression:**
+#### Toggling Noise Suppression:
 
 ```cs
 NoiseSuppressionBox.Toggled += (toggled) => {
