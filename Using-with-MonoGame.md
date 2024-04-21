@@ -18,7 +18,7 @@ To begin, [create a MonoGame project if you havent](https://docs.monogame.net/ar
 
 ### Recording & Sending
 
-Here you have two choices. You can either using the native [MonoGame Microphone's `GetData()` functions](https://docs.monogame.net/api/Microsoft.Xna.Framework.Audio.Microphone.html#Microsoft_Xna_Framework_Audio_Microphone_GetData_System_Byte___) or use the `BasicMicrophoneRecorder` class. 
+Here you have two choices. You can either using the native [MonoGame Microphone's `GetData()` functions and `BufferAvailable` events](https://docs.monogame.net/api/Microsoft.Xna.Framework.Audio.Microphone.html#Microsoft_Xna_Framework_Audio_Microphone_GetData_System_Byte___) or use the `BasicMicrophoneRecorder` class. 
 
 No format conversion is needed (as its 16-bit PCM) but it forces you to record **atleast 100 ms of buffers**, which could introduce latency or other constraints. Which is why I recommend you use the `BasicMicrophoneRecorder` class to do the job.
 
