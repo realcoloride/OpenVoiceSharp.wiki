@@ -12,6 +12,8 @@ Agnostic VoIP Voice Chat and Audio Streaming C# library.
 
 [Audio Formats per Engine](https://github.com/realcoloride/OpenVoiceSharp/wiki/Audio-Formats-per-Engine)
 
+[Using Ciruclar Buffers](https://github.com/realcoloride/OpenVoiceSharp/wiki/Using-Circular-Buffers)
+
 ----
 
 ### Quick start for Game Engines:
