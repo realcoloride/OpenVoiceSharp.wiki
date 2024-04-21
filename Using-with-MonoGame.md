@@ -165,7 +165,7 @@ void HandleMessageFrom(SteamId steamid, byte[] data)
 
 Sadly, MonoGame does not have a native way of handling real time audio effects as of now. 
 
-But for noise suppression, its extremely straight forward:
+But for noise suppression, it is extremely straight forward:
 
 ```cs
 if (keyboardState.IsKeyDown(Keys.F) && !BusyTogglingNoiseSuppression)
