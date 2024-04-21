@@ -8,6 +8,21 @@ Agnostic VoIP Voice Chat and Audio Streaming C# library.
 
 [Whats OpenVoiceSharp?](https://github.com/realcoloride/OpenVoiceSharp/blob/master/README.md)
 
-[Getting started](https://github.com/realcoloride/OpenVoiceSharp/wiki/Getting%20Started)
+[Getting started](https://github.com/realcoloride/OpenVoiceSharp/wiki/Getting%20Started) 
 
 [Audio Formats per Engine](https://github.com/realcoloride/OpenVoiceSharp/wiki/Audio-Formats-per-Engine)
+
+----
+
+### Quick start for Game Engines:
+
+>[!WARNING]
+>I highly recommend you take the time to read [Getting started](https://github.com/realcoloride/OpenVoiceSharp/wiki/Getting%20Started) before checking out examples on your game engine.
+
+#### <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Godot_icon.svg/1200px-Godot_icon.svg.png" alt="Godot Engine" width="24" height="24"> [Using with Godot Engine](https://github.com/realcoloride/OpenVoiceSharp/wiki/Using-with-Godot-Engine)
+
+#### <img src="https://avatars.githubusercontent.com/u/4772066?s=280&v=4" alt="MonoGame" width="24" height="24"> [Using with MonoGame](https://github.com/realcoloride/OpenVoiceSharp/wiki/Using-with-MonoGame)
+
+#### <img src="https://cdn.worldvectorlogo.com/logos/unity-69.svg" alt="Unity" width="24" height="24"> [Using with Unity](https://github.com/realcoloride/OpenVoiceSharp/wiki/Using-with-Unity)
+
+#### <img src="https://thumbnails.pcgamingwiki.com/d/d6/Engine_-_FNA_-_logo.svg/300px-Engine_-_FNA_-_logo.svg.png" alt="FNA" width="24" height="8"> [Using with FNA](https://github.com/realcoloride/OpenVoiceSharp/wiki/Using-with-FNA)
