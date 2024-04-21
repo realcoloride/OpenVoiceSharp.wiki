@@ -254,9 +254,14 @@ ReverbBox.Toggled += (toggled) => {
 
 Here it is pretty straightforward, I make a new Bus that adds the reverb effect and I enable/disable it whenever the reverb box is toggled.
 
-**As of toggling Noise Suppresion:**
+**As of toggling Noise Suppression:**
 
-soon
+```cs
+NoiseSuppressionBox.Toggled += (toggled) => {
+	VoiceChatInterface.EnableNoiseSuppression = toggled;
+};
+```
+Very straight forward, just toggle `EnableNoiseSuppression` from the `VoiceChatInterface` on or off.
 
 >[!TIP]
 > The sample logic can be applied for any kind of effects you wish to make, for instance, if you make proximity chat and your players are in an echoey room, you can implement the Reverb effect shown here. If you wish to see more information about audio effects (with any engine), [click here](https://github.com/realcoloride/OpenVoiceSharp/wiki/Voice-Effects).
