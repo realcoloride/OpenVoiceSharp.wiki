@@ -161,7 +161,7 @@ void HandleMessageFrom(SteamId steamid, byte[] data)
 
 **And thats it!**
 
-#### Toggling noise suppression and audio effects
+#### Toggling Noise Suppression
 
 Sadly, MonoGame does not have a native way of handling real time audio effects as of now. 
 
