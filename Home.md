@@ -10,6 +10,8 @@ Agnostic VoIP Voice Chat and Audio Streaming C# library.
 
 [Getting started](https://github.com/realcoloride/OpenVoiceSharp/wiki/Getting%20Started) 
 
+[Creating a dependency (linker) project ](https://github.com/realcoloride/OpenVoiceSharp/wiki/Creating-a-dependency-(linker)-project)
+
 [Audio Formats per Engine](https://github.com/realcoloride/OpenVoiceSharp/wiki/Audio-Formats-per-Engine)
 
 [Using Ciruclar Buffers](https://github.com/realcoloride/OpenVoiceSharp/wiki/Using-Circular-Buffers)
