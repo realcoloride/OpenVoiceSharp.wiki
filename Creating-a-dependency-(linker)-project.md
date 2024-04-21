@@ -39,7 +39,7 @@ The following files are:
 |`OpusDotNet.dll`|/bin/Debug/net6.0/OpusDotNet.dll|
 |`opus.dll`|/bin/Debug/net6.0/runtimes/win-x64/opus.dll|
 |`rnnoise.dll`|/bin/Debug/net6.0/runtimes/win-x64/rnnoise.dll|
-|`WebRtcVad.dll`|/Users/[user]/.nuget/packages/webrtcvadsharp/[version]/build/win-x64/WebRtcVad.dll|
+|`WebRtcVad.dll`|X:/Users/[user]/.nuget/packages/webrtcvadsharp/[version]/build/win-x64/WebRtcVad.dll|
 |`WebRtcVadSharp.NET.dll`|/bin/Debug/net6.0/WebRtcVadSharp.dll|
 
 If the following DLL is already present, you do not need to copy it.
