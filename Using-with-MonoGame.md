@@ -44,6 +44,29 @@ MicrophoneRecorder.StartRecording();
 
 ### Playing back
 
+> [!TIP]
+> Like I say for any other engine or app, I highly advise you use another thread than the main thread to do this for performance. But because this is meant to be a barebones boilerplate for you to implement, thus I have not considered crucial performance in mind, but the following example should be fast and efficient enough for most CPUs.
+
+The workflow should look a little bit like this:
+```
+Profile class containg Steam user
+|_ Friend for the Steam user instance
+|_ DynamicSoundEffectInstance per user
+|_ Texture2D for the avatar
+```
+
+The `Profile` class contains those basic properties but they can be customized by your own class or workflow. The [`Profile.cs`](https://github.com/realcoloride/OpenVoiceSharpMonoGame/blob/master/Profile.cs) sample contains also a basic asynchronous way of loading the steam avatar into a `Texture2D` instance.
+
+**Lets cover this via bullet points:**
+
+#### Creating the audio playbacks
+
+**To play back the audio we receive, we have 3 major questions to answer:**
+
+1. How do I stream audio in MonoGame?
+2. How do I supply PCM samples (voice data)?
+3. How do I play back the samples?
+
 soon
 
 ## Demo & conclusion
