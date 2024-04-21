@@ -70,7 +70,121 @@ The `Profile` class contains those basic properties but they can be customized b
 2. How do I supply PCM samples (voice data)?
 3. How do I play back the samples?
 
-soon
+For the first question, XNA blessed us with the [`DynamicSoundEffectInstance`](https://docs.monogame.net/api/Microsoft.Xna.Framework.Audio.DynamicSoundEffectInstance.html) class, that allows for automatic playback by supplying 16-bit PCM samples, which means no conversion is needed!
+
+First, we need to create a the sound effect instance and set it to the correct sample rate and channel type.
+```cs
+public DynamicSoundEffectInstance SoundEffectInstance = new(VoiceChatInterface.SampleRate, AudioChannels.Stereo);
+```
+
+Make sure to play the sound whenever the instance is created to automatically start buffering the incoming audio.
+```cs
+public Profile(Friend member) {
+    SteamMember = member;
+
+    SoundEffectInstance.Volume = 1.0f;
+    SoundEffectInstance.Play();
+}
+```
+
+The `Profile` containing this information and the sound effect instance is created automatically when a player joins the lobby and when you join the lobby (to sync previous players and allocate their sound effect instance).
+
+Profile management:
+```cs
+// profile
+private Profile GetProfile(SteamId steamId) => Profiles[steamId];
+private async Task CreateProfile(Friend friend)
+{
+    // avoid creating clones
+    if (Profiles.ContainsKey(friend.Id)) return;
+
+    Profile profile = new(friend);
+    await profile.LoadAvatar();
+
+    Profiles.Add(friend.Id, profile);
+}
+public void DeleteProfile(SteamId steamId)
+{
+    Profiles.Remove(steamId);
+}
+```
+
+Steam events management:
+```cs
+// steam events
+SteamMatchmaking.OnLobbyMemberJoined += async (lobby, friend) =>
+{
+    await CreateProfile(friend);
+};
+SteamMatchmaking.OnLobbyMemberLeave += (lobby, friend) =>
+{
+    DeleteProfile(friend.Id);
+};
+
+SteamMatchmaking.OnLobbyEntered += async (joinedLobby) =>
+{
+    Status = "Connected";
+
+    // set to current lobby
+    Lobby = joinedLobby;
+
+    // setup
+    await SetupLobby();
+
+    Action = "stop hosting";
+
+    Connected = true;
+};
+```
+
+>[!TIP]
+>`SetupLobby();` handles creating the profiles of the people that were before us in the lobby.
+
+_See [`Game1.cs`](https://github.com/realcoloride/OpenVoiceSharpMonoGame/blob/master/Game1.cs) for more details._
+
+#### Decode the data and playback
+
+Great, we have prepared our streams to feed them voice data so to answer the second question, once we've created our sound effect instances to handle the playback we can use the `SubmitBuffer` function to submit 16-bit PCM buffer once we have our instance.
+
+```cs
+void HandleMessageFrom(SteamId steamid, byte[] data)
+{
+    if (steamid == SteamClient.SteamId || !Profiles.ContainsKey(steamid)) return;
+
+    // decode data
+    (byte[] decodedData, int decodedLength) = VoiceChatInterface.WhenDataReceived(data, data.Length);
+
+    // push to sound effect instance buffer
+    GetProfile(steamid).SoundEffectInstance.SubmitBuffer(decodedData);
+}
+```
+
+**And thats it!**
+
+#### Toggling noise suppression and bus effects
+
+Sadly, MonoGame does not have a native way of handling real time audio effects as of now. 
+
+But for noise suppression, its extremely straight forward:
+
+```cs
+if (keyboardState.IsKeyDown(Keys.F) && !BusyTogglingNoiseSuppression)
+{
+    Task.Run(async () =>
+    {
+        BusyTogglingNoiseSuppression = true;
+        
+        // invert
+        VoiceChatInterface.EnableNoiseSuppression = !VoiceChatInterface.EnableNoiseSuppression;
+
+        // cooldown
+        await Task.Delay(700);
+        BusyTogglingNoiseSuppression = false;
+    });
+}
+```
+
+Here I have a small cooldown system in place, but all you have to do is just toggle `EnableNoiseSuppression` from the `VoiceChatInterface` on or off.
 
 ## Demo & conclusion
 
