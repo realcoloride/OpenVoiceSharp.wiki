@@ -49,7 +49,7 @@ MicrophoneRecorder.StartRecording();
 ### Playing back
 
 > [!TIP]
-> Like I say for any other engine or app, I highly advise you use another thread than the main thread to do this for performance. But because this is meant to be a barebones boilerplate for you to implement, thus I have not considered crucial performance in mind, but the following example should be fast and efficient enough for most CPUs on the main thread.
+> Like I say for any other engine or app, I highly advise you use another thread than the main thread to do this for performance. But because this is meant to be a barebones boilerplate for you to implement, I have not considered crucial performance in mind. However, the following example should be fast and efficient enough for most CPUs on the main thread.
 
 The workflow should look a little bit like this:
 ```
