@@ -73,9 +73,8 @@ dotnet add package openvoicesharp
 
 # How do I use OpenVoiceSharp?
 
-> For a very basic example of recording, encoding and decoding, check out [`Example.cs`](https://github.com/realcoloride/OpenVoiceSharp/blob/master/Example.cs).
-
-Otherwise, here's the very short answer:
+For a very basic example of recording, encoding and decoding, check out [`Example.cs`](https://github.com/realcoloride/OpenVoiceSharp/blob/master/Example.cs).
+_Otherwise..._
 
 ## If you know what you're doing
 ### To send/encode
