@@ -8,7 +8,12 @@ Once that's done, you will notice that you can now use **OpenVoiceSharp**. Howev
 
 ### Linking DLL files
 
-Soon
+First of, [install the **OpenVoiceSharp** package on your MonoGame project](https://github.com/realcoloride/OpenVoiceSharp/wiki/Getting%20Started#how-do-i-install-openvoicesharp).
+
+To link the **OpenVoiceSharp** DLL files, [create a dependency (linker) project](https://github.com/realcoloride/OpenVoiceSharp/wiki/Creating-a-dependency-(linker)-project#on-net-60) and copy the required DLLs in the project's folder.
+
+> [!NOTE]  
+> For simplicity's sake and for the Unity example aswell, I used the [Steamworks SDK](https://partner.steamgames.com/doc/sdk) for the networking via the [`Facepunch.Steamworks`](https://wiki.facepunch.com/steamworks/). That behavior can of course be customized according to your needs. To link the DLLs [click here](https://wiki.facepunch.com/steamworks/Setting_Up#dlls). Use the `Steamworks 1.48a` version of the SDK and the test steam app id `480` (Spacewar).
 
 ## Usage
 
@@ -23,9 +28,6 @@ Here you have two choices. You can either use the native [MonoGame Microphone's 
 No format conversion is needed (as its 16-bit PCM) but it forces you to record a buffer of **atleast 100 ms**, which could introduce latency or other constraints. Which is why I recommend you use the `BasicMicrophoneRecorder` class to do the job.
 
 The following samples are going to come from [`Game1.cs`](https://github.com/realcoloride/OpenVoiceSharpMonoGame/blob/main/Game1.cs).
-
-> [!NOTE]  
-> For simplicity's sake and for the Unity example aswell, I used [Steamworks SDK](https://partner.steamgames.com/doc/sdk) for the networking via the [`Facepunch.Steamworks`](https://wiki.facepunch.com/steamworks/). That behavior can of course be customized according to your needs.
 
 ```cs
 // microphone rec
