@@ -13,7 +13,7 @@ First of, [install the **OpenVoiceSharp** package on your MonoGame project](http
 To link the **OpenVoiceSharp** DLL files, [create a dependency (linker) project](https://github.com/realcoloride/OpenVoiceSharp/wiki/Creating-a-dependency-(linker)-project#on-net-60) and copy the required DLLs in the project's folder.
 
 > [!NOTE]  
-> For simplicity's sake and for the Unity example aswell, I used the [Steamworks SDK](https://partner.steamgames.com/doc/sdk) for the networking via the [`Facepunch.Steamworks`](https://wiki.facepunch.com/steamworks/). That behavior can of course be customized according to your needs. To link the DLLs [click here](https://wiki.facepunch.com/steamworks/Setting_Up#dlls). Use the `Steamworks 1.48a` version of the SDK and the test steam app id `480` (Spacewar).
+> For simplicity's sake and for the Unity example aswell, I used the [Steamworks SDK](https://partner.steamgames.com/doc/sdk) for the networking via the [`Facepunch.Steamworks`](https://wiki.facepunch.com/steamworks/) package. The following behavior and networking system can of course be customized according to your needs. To link the DLLs [click here](https://wiki.facepunch.com/steamworks/Setting_Up#dlls). Use the `Steamworks 1.48a` version of the SDK and the test steam app id `480` (Spacewar).
 
 ## Usage
 
