@@ -30,3 +30,7 @@ Agnostic VoIP Voice Chat and Audio Streaming C# library.
 ### <img src="https://cdn.worldvectorlogo.com/logos/unity-69.svg" alt="Unity" width="24" height="24"> [Using with Unity](https://github.com/realcoloride/OpenVoiceSharp/wiki/Using-with-Unity)
 
 ### <img src="https://thumbnails.pcgamingwiki.com/d/d6/Engine_-_FNA_-_logo.svg/300px-Engine_-_FNA_-_logo.svg.png" alt="FNA" width="24" height="8"> [Using with FNA](https://github.com/realcoloride/OpenVoiceSharp/wiki/Using-with-FNA)
+
+### Quick start for Audio Engines (C#):
+
+### <img src="https://icons.iconarchive.com/icons/simpleicons-team/simple/256/fmod-icon.png" alt="FMOD" width="24" height="24"> [Using with FMOD](https://github.com/realcoloride/OpenVoiceSharp/wiki/Using-with-FMOD)
