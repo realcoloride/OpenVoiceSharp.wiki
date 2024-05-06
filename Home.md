@@ -34,5 +34,3 @@ Agnostic VoIP Voice Chat and Audio Streaming C# library.
 ### Quick start for Audio Engines (C#):
 
 ### <img src="https://icons.iconarchive.com/icons/simpleicons-team/simple/256/fmod-icon.png" alt="FMOD" width="24" height="24"> [Using with FMOD](https://github.com/realcoloride/OpenVoiceSharp/wiki/Using-with-FMOD)
-
-### [Using with SharpAudio](https://github.com/realcoloride/OpenVoiceSharp/wiki/Using-with-SharpAudio)
