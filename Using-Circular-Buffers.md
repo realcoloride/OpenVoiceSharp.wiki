@@ -2,7 +2,7 @@
 
 A circular buffer, according to Wikipedia is:
 
-![image](https://github.com/realcoloride/OpenVoiceSharp/assets/108619637/c869d0bc-1c59-4a2e-9324-1b9aaa2e6120)
+![Wikipedia definition](https://github.com/realcoloride/OpenVoiceSharp/assets/108619637/c869d0bc-1c59-4a2e-9324-1b9aaa2e6120)
 
 **Or in short, a buffer that eats, reads into an infinite cycle.**
 
@@ -20,7 +20,8 @@ So, instead, if the game engine only supports playing a clip, then switch to the
 
 It can be used for buffering: e.g. to record microphone data, or, e.g. to read the voice data.
 
-![image](https://github.com/realcoloride/OpenVoiceSharp/assets/108619637/d53a820a-2aa2-4eaf-a11a-e945cc86bca1)
+![Diagram](https://github.com/realcoloride/OpenVoiceSharp/assets/108619637/f857f633-7d83-4f89-843f-b5751dddb899)
+
 
 # The implementation
 
