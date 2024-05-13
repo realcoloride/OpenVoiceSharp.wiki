@@ -25,7 +25,7 @@ It can be used for buffering: e.g. to record microphone data, or, e.g. to read t
 
 # The implementation
 
-OpenVoiceSharp comes with a Circular Audio Buffer implementation with whatever type of data along with the size of the buffer, along as its a `struct`. The following class `CircularAudioBuffer` ([file here](https://github.com/realcoloride/OpenVoiceSharp/blob/master/CircularAudioBuffer.cs)) contains all implementation needed.
+OpenVoiceSharp comes with a generic Circular Audio Buffer implementation with whatever type of data along with the size of the buffer, **as long as its a `struct`**. The following class `CircularAudioBuffer<T>` ([file here](https://github.com/realcoloride/OpenVoiceSharp/blob/master/CircularAudioBuffer.cs)) contains all implementation needed.
 
 For a fully fledged example, please see the Unity implementation (soon).
 
