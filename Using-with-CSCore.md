@@ -16,6 +16,10 @@ The following examples are going to come out of the [`AudioManager.cs`](https://
 First of, we create the audio source for our player and then we store it in a dictionary:
 
 ```cs
+private static CSCore.WaveFormat CSCoreWaveFormat = new(VoiceChatInterface.SampleRate, 16, 2); // stereo
+
+...
+
 private static void CreateAudioSource(SteamId steamId)
 {
 	if (AudioSources.ContainsKey(steamId)) return;
