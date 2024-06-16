@@ -50,7 +50,7 @@ You can replace `SteamNetworking.SendP2PPacket` by the method/way of your choice
 
 ### Playing back
 
-[!TIP]
+>[!TIP]
 >Like I say for any other engine or app, I highly advise you use another thread than the main thread to decode packets for performance. While OpenVoiceSharp overall is very light on the CPU, if you have optimization in mind or its crucial (like if your lobby has tons of players), it can be beneficial to look at decoding the voice data in another dedicated thread. But because this is meant to be a barebones boilerplate for you to implement, this should run relatively fine on the main thread and should be fast enough for all CPUs.
 
 Because Unity doesn't support to natively read an unrestricted amount of PCM samples on demand (you need a filter for stuff like this and accumulate blank samples and it requires at least 4096 PCM samples sadly), you are going to need to use a [circular buffer](https://github.com/realcoloride/OpenVoiceSharp/wiki/Using-Circular-Buffers) to accumulate the incoming data and once the buffer is full replay them. This adds latency sadly but if the latency is too low, it can cause audio cracking, since you have to constantly replay an audio clip, speaking of which will be used to play back our samples. Any extra samples are disregarded until the available samples are all read (consumed).
