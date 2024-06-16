@@ -101,7 +101,10 @@ void HandleMessageFrom(SteamId steamid, byte[] data)
     VoiceUtilities.Convert16BitToFloat(decodedData, samples);
 
     // push to circular voice buffer
-    VoiceBuffers[steamid].PushChunk(samples);
+    var circularBuffer = VoiceBuffers[steamid];
+    circularBuffer.PushChunk(samples);
+
+    VoiceBuffers[steamid] = circularBuffer;
 }
 ```
 
@@ -111,21 +114,26 @@ And then, in the main thread, we loop the players individually to read the sampl
 
 ```cs
 // handle voice buffers reading (I recommend you thread this!!)
-foreach (SteamId steamId in VoiceBuffers.Keys)
+SteamId steamId;
+for (int i = 0; i < keys.Length; i++)
 {
-    // create all previous profiles
-    if (!VoiceBuffers.ContainsKey(steamId)) continue;
+	steamId = keys[i];
 
-    // check if full
-    CircularAudioBuffer<float> voiceBuffer = VoiceBuffers[steamId];
-    if (!voiceBuffer.BufferFull) return;
+	// create all previous profiles
+	if (!VoiceBuffers.ContainsKey(steamId)) continue;
 
-    // submit to audio clip and play
-    AudioSource voiceSource = GetComponentFromProfile<AudioSource>(GetProfile(steamId), "VoiceSource");
+	// check if full
+	CircularAudioBuffer<float> voiceBuffer = VoiceBuffers[steamId];
+	if (!voiceBuffer.BufferFull) continue;
 
-    // read all data and play
-    voiceSource.clip.SetData(voiceBuffer.ReadAllBuffer(), 0);
-    voiceSource.Play();
+	// submit to audio clip and play
+	AudioSource voiceSource = GetComponentFromProfile<AudioSource>(GetProfile(steamId), "VoiceSource");
+
+	// read all data and play
+	voiceSource.clip.SetData(voiceBuffer.ReadAllBuffer(), 0);
+	voiceSource.Play();
+
+	VoiceBuffers[steamId] = voiceBuffer;
 }
 ```
 
