@@ -1,12 +1,28 @@
 ## Installation
 
-### Installation the NuGet package
+### Installing the NuGet package
 
-soon
+To install **OpenVoiceSharp** via NuGet, [check here](https://github.com/realcoloride/OpenVoiceSharp/wiki/Getting%20Started#how-do-i-install-openvoicesharp).
+
+Once that's done, you will notice that you can now use **OpenVoiceSharp**. However, you will also notice upon running that your game/app will crash due to the fact the libraries are not in the folder.
 
 ### Linking DLL files
 
-soon
+#### For OpenVoiceSharp 
+
+First of, [install the **OpenVoiceSharp** package on your MonoGame project](https://github.com/realcoloride/OpenVoiceSharp/wiki/Getting%20Started#how-do-i-install-openvoicesharp).
+
+To link the **OpenVoiceSharp** DLL files, [create a dependency (linker) project](https://github.com/realcoloride/OpenVoiceSharp/wiki/Creating-a-dependency-(linker)-project#on-net-60) and copy the required DLLs in the project's folder, in a folder names `Plugins`.
+
+Then, for each required DLL file, make sure to set the compatibility to `Intel-64 Windows x64`.
+
+![image](https://github.com/realcoloride/OpenVoiceSharp/assets/108619637/cbdd46c6-edfc-4f86-9fd1-61181f6d68f7)
+
+**This will be required to be done every time you update OpenVoiceSharp or for each module (OpusDotNet, RNNoise, WebRtcVad, etc...)**
+
+#### For the Steam networking
+
+For more details on how to install it on your project, [see the Setting Up page from Facepunch's website](https://wiki.facepunch.com/steamworks/Setting_Up).
 
 > [!NOTE]  
 > For simplicity's sake, I used the [Steamworks SDK](https://partner.steamgames.com/doc/sdk) for the networking via the [`Facepunch.Steamworks`](https://wiki.facepunch.com/steamworks/) package. The following behavior and networking system can of course be customized according to your needs. To link the DLLs [click here](https://wiki.facepunch.com/steamworks/Setting_Up#dlls). Use the `Steamworks 1.48a` version of the SDK and the test steam app id `480` (Spacewar).
