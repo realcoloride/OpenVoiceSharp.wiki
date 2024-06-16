@@ -161,7 +161,7 @@ void HandleMessageFrom(SteamId steamid, byte[] data)
 }
 ```
 
-**And thats it!**
+**And that's it!**
 
 #### Toggling Noise Suppression
 
