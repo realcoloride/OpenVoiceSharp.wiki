@@ -33,4 +33,6 @@ Agnostic VoIP Voice Chat and Audio Streaming C# library.
 
 ### Quick start for Audio Engines (C#):
 
-### <img src="https://icons.iconarchive.com/icons/simpleicons-team/simple/256/fmod-icon.png" alt="FMOD" width="24" height="24"> [Using with FMOD](https://github.com/realcoloride/OpenVoiceSharp/wiki/Using-with-FMOD)
+### <img src="https://github.com/realcoloride/OpenVoiceSharp/assets/108619637/beb8b7e8-65b0-44af-a7eb-750f4fe22866" alt="CSCore" width="24" height="24"> [Using with CSCore](https://github.com/realcoloride/OpenVoiceSharp/wiki/Using-with-CSCore)
+
+### <img src="https://avatars.githubusercontent.com/u/11003971?s=480&v=4" alt="NAudio" width="24" height="24"> [Using with NAudio](https://github.com/realcoloride/OpenVoiceSharp/wiki/Using-with-NAudio)
