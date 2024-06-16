@@ -28,7 +28,7 @@ However, you can (natively to Windows) use the provided `BasicMicrophoneRecorder
 >[!NOTE]
 >As mentioned before, for the networking, I've decided to use [Facepunch.Steamworks](https://wiki.facepunch.com/steamworks/) ([_for Steam-based multiplayer_](https://partner.steamgames.com/doc/sdk) to handle networking. _Of course, not much has to be changed in your project as you really will have to change (depending on the way you send packets) is to send binary over the network, which should be supported by most networking protocols/libraries you can use on Unity._
 
-The following samples are going to come from [VoiceChatManager.cs](https://github.com/realcoloride/OpenVoiceSharpUnity/blob/main/VoiceChatManager.cs).
+The following samples are going to come from [`VoiceChatManager.cs`](https://github.com/realcoloride/OpenVoiceSharpUnity/blob/main/VoiceChatManager.cs).
 ```cs
 // microphone rec
 MicrophoneRecorder.DataAvailable += (pcmData, length) => {
@@ -130,7 +130,7 @@ foreach (SteamId steamId in VoiceBuffers.Keys)
 ```
 
 >[!TIP]
->Do not hesitate to look at the [VoiceChatManager.cs](https://github.com/realcoloride/OpenVoiceSharpUnity/blob/main/VoiceChatManager.cs) file if you feel lost or you need to use the code.
+>Do not hesitate to look at the [`VoiceChatManager.cs`](https://github.com/realcoloride/OpenVoiceSharpUnity/blob/main/VoiceChatManager.cs) file if you feel lost or you need to use the code.
 
 **And that's it!**
 
